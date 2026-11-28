@@ -4,13 +4,13 @@
    ============================================ */
 
 const LIVE_OFFERS_METADATA = {
-  lastUpdated: "2026-11-28T14:38:08.179Z",
+  lastUpdated: "2026-11-28T22:15:53.352Z",
   status: "success",
   currentMarketPrices: {
   "latam": 23,
   "smiles": 17.5,
   "azul": 13,
-  "livelo": 21.6,
+  "livelo": 35,
   "esfera": 35,
   "aadvantage": 130,
   "tap": 44
@@ -19,86 +19,20 @@ const LIVE_OFFERS_METADATA = {
 
 const LIVE_OFFERS = [
   {
+    "id": "auto_20261128_0",
+    "title": "Cupom Mercado Livre: ganhe 10% OFF em compras a partir de R$ 79",
+    "description": "Cupom tem limite de ativações e deve esgotar logo O post Cupom Mercado Livre: ganhe 10% OFF em compras a partir de R$ 79 apareceu primeiro em Melhores Cartões. <a href=\"https://www.melhorescartoes.com.br/cupom-mercado-livre-10-off-28nov26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "",
+    "startDate": "2026-11-28",
+    "endDate": null,
+    "image": "",
+    "active": true,
+    "isAuto": true
+  },
+  {
     "id": "auto_20261128_1",
-    "title": "Portugal! Voos para Lisboa com bagagem por 76 mil pontos Azul o trecho",
-    "description": "O Azul Pelo Mundo está com bons preços de passagens aéreas para Lisboa, em Portugal, por 76.500 pontos Azul + taxas aeroportuárias, com saídas do Aeroporto de Guarulhos, em São Paulo. São opções pa... <a href=\"https://www.melhoresdestinos.com.br/milhas/voos-lisboa-bagagem-taag-nov26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "azul",
-    "startDate": "2026-11-28",
-    "endDate": null,
-    "image": "",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261128_2",
-    "title": "Prorrogado! Assine o Clube Livelo e acumule 105.000 pontos em 1 ano com nosso cupom exclusivo – milheiro a partir de R$ 21,60",
-    "description": "Nova chance para assinar o Clube Livelo e ganhar pontos bônus! A oferta exclusiva que oferece 105.000 pontos em um ano com a assinatura do Clube Especial foi prorrogada e agora é válida até a próxi... <a href=\"https://www.melhoresdestinos.com.br/milhas/prorrogado-clube-livelo-105k-pontos-nov26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "livelo",
-    "startDate": "2026-11-28",
-    "endDate": null,
-    "image": "",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261128_3",
-    "title": "Black Friday: Amazon oferece 25% de desconto a cada R$ 99 em produtos Nivea",
-    "description": "Cuidar da pele pagando menos é tudo de bom! O post Black Friday: Amazon oferece 25% de desconto a cada R$ 99 em produtos Nivea apareceu primeiro em Melhores Cartões. <a href=\"https://www.melhorescartoes.com.br/nivea-25-desconto-amazon-28nov26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "",
-    "startDate": "2026-11-28",
-    "endDate": null,
-    "image": "/img/logo-cupons/amazon.png",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261128_4",
-    "title": "Ganhe até R$ 300 de desconto em compras com cupom Magalu – são 3 novos códigos!",
-    "description": "Mas é bom ser rápido se quiser economizar, pois os cupons têm limite de ativações e podem esgotar em poucos minutos. O post Ganhe até R$ 300 de desconto em compras com cupom Magalu – são 3 novos có... <a href=\"https://www.melhorescartoes.com.br/cupom-magalu-ate-300-off-28nov26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "",
-    "startDate": "2026-11-28",
-    "endDate": null,
-    "image": "",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261128_5",
-    "title": "Ainda dá tempo! Até 40% OFF em roupas, calçados e acessórios na Black Friday Nike",
-    "description": "Cupom é válido até o dia 30/11, mas produtos têm estoque limitado O post Ainda dá tempo! Até 40% OFF em roupas, calçados e acessórios na Black Friday Nike apareceu primeiro em Melhores Cartões. <a href=\"https://www.melhorescartoes.com.br/cupom-black-friday-nike-40-off-28nov26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "",
-    "startDate": "2026-11-28",
-    "endDate": "2026-11-30",
-    "image": "https://imgnike-a.akamaihd.net/768x768/021833IHA1.jpg",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261128_6",
-    "title": "Black Friday Amazon! Leve 3 vinhos por apenas R$ 89,90 – menos de R$ 30 cada",
-    "description": "Sua adega e seu bolso agradecem! O post Black Friday Amazon! Leve 3 vinhos por apenas R$ 89,90 – menos de R$ 30 cada apareceu primeiro em Melhores Cartões. <a href=\"https://www.melhorescartoes.com.br/leve-3-vinhos-por-8990-28nov26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "",
-    "startDate": "2026-11-28",
-    "endDate": null,
-    "image": "https://m.media-amazon.com/images/I/21nPAlDuU+L._SL500_.jpg",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261128_7",
-    "title": "3 novos cupons! Mercado Livre oferece até 20% de desconto em compras",
-    "description": "Cupons têm limite de ativações O post 3 novos cupons! Mercado Livre oferece até 20% de desconto em compras apareceu primeiro em Melhores Cartões. <a href=\"https://www.melhorescartoes.com.br/3-novos-cupons-mercado-livre-28nov26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "",
-    "startDate": "2026-11-28",
-    "endDate": null,
-    "image": "",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261128_8",
-    "title": "Baixou! Mega Promo Latam Pass tem voos a partir de 2.066 milhas o trecho",
-    "description": "A Mega Promo Latam Pass tá rolando e os preços baixaram! Encontramos voos a partir de apenas 2.066 milhas o trecho, mais taxas aeroportuárias, para diferentes destinos nacionais. O menor valor é pa... <a href=\"https://www.melhoresdestinos.com.br/milhas/mega-promo-latam-pass-bf-2026\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "title": "Portugal com a Latam! Voos de São Paulo para Lisboa a partir de 52 mil milhas o trecho",
+    "description": "Mais cedo você viu aqui no Melhores Destinos uma seleção de passagens aéreas para Lisboa com pontos Azul para voar com a Taag, agora é a hora de conferir voos da Latam para a capital portuguesa! En... <a href=\"https://www.melhoresdestinos.com.br/milhas/voos-latam-portugal-sp-nov26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "latam",
     "startDate": "2026-11-28",
     "endDate": null,
@@ -107,13 +41,57 @@ const LIVE_OFFERS = [
     "isAuto": true
   },
   {
-    "id": "auto_20261128_9",
-    "title": "Só até às 10h! Até 67% OFF em copos e garrafas na Black Friday Stanley",
-    "description": "Oportunidade única para aumentar sua coleção Stanley! O post Só até às 10h! Até 67% OFF em copos e garrafas na Black Friday Stanley apareceu primeiro em Melhores Cartões. <a href=\"https://www.melhorescartoes.com.br/black-friday-stanley-ate-67-off-28nov26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "id": "auto_20261128_2",
+    "title": "Califórnia! Passagens aéreas para Los Angeles a partir de 42 mil milhas o trecho",
+    "description": "Baixaram os preços das passagens aéreas para os Estados Unidos! Encontramos voos na Mega Promo da Latam para Los Angeles, na Califórnia, a partir de 42.342 milhas Latam Pass o trecho + taxas aeropo... <a href=\"https://www.melhoresdestinos.com.br/milhas/voos-los-angeles-latam-california-nov26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "latam",
+    "startDate": "2026-11-28",
+    "endDate": null,
+    "image": "",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261128_4",
+    "title": "Cupom Azul Viagens: ganhe até 30% de desconto no resgate de pacotes e aluguel de carro",
+    "description": "O Azul Viagens está com 4 novos cupons ativos que oferecem até 30% de desconto em pacotes (aéreo + hotel) e aluguel de carro, válidos para reservas em reais ou resgates com pontos. O desconto é vál... <a href=\"https://www.melhorescartoes.com.br/azul-viagens-cupons-30-off-nov26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "azul",
+    "startDate": "2026-11-28",
+    "endDate": null,
+    "image": "/_emdash/api/media/file/01M8HP1X4AVZC7V9YJJMG6NA9P.01M8HP1XYW2B5P3KKSZNNB0F2S.png",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261128_5",
+    "title": "Natal vem aí! Ganhe R$ 40 OFF em itens natalinos com cupom Mercado Livre - e tem mais desconto!",
+    "description": "Cupons são válidos até as 19h ou enquanto durar o estoque O post Natal vem aí! Ganhe R$ 40 OFF em itens natalinos com cupom Mercado Livre - e tem mais desconto! apareceu primeiro em Melhores Cartões. <a href=\"https://www.melhorescartoes.com.br/cuppom-mercado-livre-15h-28nov26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "",
     "startDate": "2026-11-28",
     "endDate": null,
-    "image": "https://www.stanley1913.com.br/cdn/shop/files/rose_quartz_887_1.png?v=1773056811",
+    "image": "",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261128_6",
+    "title": "Chile! Latam Pass tem voos para Santiago a partir de 21 mil milhas o trecho",
+    "description": "A Mega Promo da Latam está com promoções de passagens aéreas para Santiago, no Chile, a partir de 21.941 milhas o trecho + taxas, com datas entre janeiro e junho de 2027. Os menores preços são com ... <a href=\"https://www.melhoresdestinos.com.br/milhas/voos-latam-friday-chile-nov26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "latam",
+    "startDate": "2026-11-28",
+    "endDate": null,
+    "image": "",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261128_8",
+    "title": "Fome de Méqui! Ganhe 10 pontos Livelo por real na compra de combos do McDonald’s",
+    "description": "Final de semana combina com fome de Méqui e também fome de milhas! 🍔✈️ É que a Livelo prorrogou a oferta da MéquiFriday que oferece 10 pontos por real gasto na compra de combos McOfertas seleciona... <a href=\"https://www.melhorescartoes.com.br/livelo-mcdonalds-prorrogado-nov26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "livelo",
+    "startDate": "2026-11-28",
+    "endDate": null,
+    "image": "/_emdash/api/media/file/01M8HEM9E7B7YKAPJ2DJADTBHK.01M8HEMADYNV0MQQF8B4Q8MD11.png",
     "active": true,
     "isAuto": true
   }
