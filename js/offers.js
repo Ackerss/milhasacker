@@ -4,13 +4,13 @@
    ============================================ */
 
 const LIVE_OFFERS_METADATA = {
-  lastUpdated: "2026-11-30T17:34:27.948Z",
+  lastUpdated: "2026-12-01T07:58:46.909Z",
   status: "success",
   currentMarketPrices: {
   "latam": 23,
   "smiles": 17.5,
   "azul": 13,
-  "livelo": 29.47,
+  "livelo": 35,
   "esfera": 35,
   "aadvantage": 130,
   "tap": 44
@@ -19,42 +19,9 @@ const LIVE_OFFERS_METADATA = {
 
 const LIVE_OFFERS = [
   {
-    "id": "auto_20261130_0",
-    "title": "Compre pontos Livelo com 56,6% de desconto e mais 3% OFF no Pix – milheiro a partir de R$ 29,47",
-    "description": "A Pink Friday vai até as 23h59 de hoje, 30 de novembro, e ainda dá tempo de comprar pontos com desconto para turbinar sua conta! O programa está oferecendo até 56,6% de desconto e +3% OFF para paga... <a href=\"https://www.melhorescartoes.com.br/compra-pontos-livelo-cyber-monday-nov26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "livelo",
-    "startDate": "2026-11-30",
-    "endDate": null,
-    "image": "/_emdash/api/media/file/01M8PNY5FKW74WNWAR2K1M8078.01M8PNY6530JY8DRB0VVT7J801.jpg",
-    "active": true,
-    "isAuto": true
-  },
-  {
     "id": "auto_20261130_1",
-    "title": "Novo código! Ganhe 15 pontos grátis no Mastercard Surpreenda",
-    "description": "Tem novo cupom para você garantir pontos grátis! O Mastercard Surpreenda liberou o código DEZ1526, que oferece 15 pontos para trocar por recompensas no programa. Para resgatar, siga os passos: Faça... <a href=\"https://www.melhorescartoes.com.br/mastercard-surpreenda-15-pontos-30nov26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "",
-    "startDate": "2026-11-30",
-    "endDate": null,
-    "image": "/_emdash/api/media/file/01M8PNV5YM0NTJ1B3ZAA5J613F.01M8PNV6R9VFMM6DH76NXDAH2T.png",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261130_3",
-    "title": "Últimas horas! Black Friday Stanley dá até 67% OFF em copos e garrafas térmicas",
-    "description": "Ainda é Black na Stanley! Aproveite e aumente a coleção! O post Últimas horas! Black Friday Stanley dá até 67% OFF em copos e garrafas térmicas apareceu primeiro em Melhores Cartões. <a href=\"https://www.melhorescartoes.com.br/stanley-ainda-e-black-29nov26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "",
-    "startDate": "2026-11-30",
-    "endDate": null,
-    "image": "https://www.stanley1913.com.br/cdn/shop/files/Designer_21_grande.png?v=1794602140",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261130_4",
-    "title": "Colômbia! Voos para Cartagena ou Bogotá a partir de 29 mil milhas Latam Pass o trecho",
-    "description": "A Mega Promo Latam Pass está com ótimos preços de passagens aéreas para a Colômbia! Encontramos voos para Cartagena e Bogotá a partir de 29.062 milhas o trecho + taxas aeroportuárias, com saídas de... <a href=\"https://www.melhoresdestinos.com.br/milhas/voos-latam-colombia-mega-promo-nov26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "title": "Especial Europa! Voos da Latam para Amsterdã, Bruxelas, Lisboa, Milão ou Frankfurt a partir de 47 mil milhas o trecho",
+    "description": "A Mega Promo da Latam tá acabando, mas ainda dá tempo de garantir sua Eurotrip! Preparamos uma seleção especial de voos para a Europa a partir de 47.446 milhas o trecho + taxas aeroportuárias, para... <a href=\"https://www.melhoresdestinos.com.br/milhas/selecao-mega-promo-latam-pass-europa-nov26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "latam",
     "startDate": "2026-11-30",
     "endDate": null,
@@ -63,35 +30,57 @@ const LIVE_OFFERS = [
     "isAuto": true
   },
   {
-    "id": "auto_20261130_5",
-    "title": "Termina hoje! Cupom Nike oferece 40% OFF em roupas, calçados e acessórios",
-    "description": "São mais de 1.200 produtos elegíveis O post Termina hoje! Cupom Nike oferece 40% OFF em roupas, calçados e acessórios apareceu primeiro em Melhores Cartões. <a href=\"https://www.melhorescartoes.com.br/cupom-black-friday-nike-40-off-28nov26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "id": "auto_20261130_3",
+    "title": "Última chamada! 25 promoções de milhas, cartões e cupons que terminam hoje",
+    "description": "A Black Friday passou e a Cyber Monday já tá na reta final, mas ainda dá tempo de aproveitar 25 ofertas de milhas e cartões que terminam às 23h59 de hoje, dia 30 de novembro. A lista é longa e tá c... <a href=\"https://www.melhorescartoes.com.br/promos-terminam-hoje-30nov26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "",
     "startDate": "2026-11-30",
     "endDate": null,
-    "image": "https://imgnike-a.akamaihd.net/768x768/021833IHA1.jpg",
+    "image": "",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261130_4",
+    "title": "Milheiro Azul a partir de R$ 12,73 enviando pontos UAU Caixa mais dinheiro com bônus",
+    "description": "O post Milheiro Azul a partir de R$ 12,73 enviando pontos UAU Caixa mais dinheiro com bônus apareceu primeiro em Melhores Cartões. <a href=\"https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-uau-caixa-azul-30nov26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "azul",
+    "startDate": "2026-11-30",
+    "endDate": null,
+    "image": "",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261130_5",
+    "title": "Cyber Monday: 25 lojas com até 85% de desconto prorrogado da Black Friday – só hoje!",
+    "description": "As ofertas podem se esgotar a qualquer momento, seja rápido! O post Cyber Monday: 25 lojas com até 85% de desconto prorrogado da Black Friday – só hoje! apareceu primeiro em Melhores Cartões. <a href=\"https://www.melhorescartoes.com.br/cyber-monday-30nov26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "",
+    "startDate": "2026-11-30",
+    "endDate": null,
+    "image": "/img/logo-cupons/mercadolivre.png",
     "active": true,
     "isAuto": true
   },
   {
     "id": "auto_20261130_7",
-    "title": "Nova chance! Peça o cartão Azul Itaú e ganhe até 80 mil pontos bônus",
-    "description": "Mais uma chance para quem ainda não pediu o cartão Azul Itaú! 🔥 A Cyber Monday tá rolando e o Azul Fidelidade voltou a oferecer até 80 mil pontos bônus para quem solicitar o cartão co-branded até ... <a href=\"https://www.melhorescartoes.com.br/cartas-azul-80k-pontos-voltou-nov26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "azul",
+    "title": "Shopping Smiles oferece até 27 milhas por real gasto em compras na Polishop, Portal das Malas e Magalu",
+    "description": "O Shopping Smiles está com promoção durante a Cyber Monday. Você tem a oportunidade de acumular até 27 milhas por real gasto em compras nas lojas Polishop, Portal das Malas e Magalu. A oferta é vál... <a href=\"https://www.melhorescartoes.com.br/shopping-smiles-27-milhas-parceiros-nov26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "smiles",
     "startDate": "2026-11-30",
     "endDate": null,
-    "image": "/_emdash/api/media/file/01M8PFEPJZ2S5KSN28ZG1YH10S.01M8PFEQ8MHW1HV6F3SCZF5CH4.png",
+    "image": "/_emdash/api/media/file/01M8PFZYKPAPTDJAHM5CS4S1S0.01M8PFZZSTD70SM31D25803TTZ.png",
     "active": true,
     "isAuto": true
   },
   {
     "id": "auto_20261130_8",
-    "title": "Último dia! 6 meses grátis de Duo Gourmet: 2 por 1 em restaurantes e cartão com acúmulo de pontos e salas VIP",
-    "description": "Termina hoje a promoção de Black Friday do Duo Gourmet. São 6 meses de assinatura grátis no plano anual! Fazendo sua adesão até as 23h59 de hoje (30/11), você aproveita os benefícios por 18 meses. ... <a href=\"https://www.melhorescartoes.com.br/ultimo-dia-black-friday-duo-gourmet-nov26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "title": "Lançamentos com desconto! Calças Levi's por apenas R$ 153 com cupom - 18 modelos disponíveis!",
+    "description": "Não há informações sobre a validade da oferta O post Lançamentos com desconto! Calças Levi's por apenas R$ 153 com cupom - 18 modelos disponíveis! apareceu primeiro em Melhores Cartões. <a href=\"https://www.melhorescartoes.com.br/calcas-levis-lancamento-cupom-netshoes-30nov26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "",
     "startDate": "2026-11-30",
     "endDate": null,
-    "image": "https://www.melhorescartoes.com.br/wp-content/uploads/2026/11/black-friday-duo-gourmet-6-meses-gratis-nov26.png",
+    "image": "https://www.melhorescartoes.com.br/_emdash/api/media/file/01M8HR7XEBWQ3MT47K7WMZZFGD.01M8HR7Y8K6N4AAADT2HRRXQDH.jpeg",
     "active": true,
     "isAuto": true
   }
