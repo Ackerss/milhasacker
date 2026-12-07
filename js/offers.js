@@ -4,7 +4,7 @@
    ============================================ */
 
 const LIVE_OFFERS_METADATA = {
-  lastUpdated: "2026-12-07T01:31:39.819Z",
+  lastUpdated: "2026-12-07T10:37:55.519Z",
   status: "success",
   currentMarketPrices: {
   "latam": 23,
@@ -43,7 +43,7 @@ const LIVE_OFFERS = [
   {
     "id": "auto_20261206_2",
     "title": "Barato demais! Voos entre São Paulo e Florianópolis a partir de 3 mil milhas o trecho",
-    "description": "O Latam Pass está com voos de São Paulo para Florianópolis (e vice-versa) a partir de 3 mil milhas o trecho, mais taxas aeroportuárias. Os voos estão disponíveis para viajar entre fevereiro e junho... <a href=\"https://www.melhoresdestinos.com.br/milhas/voos-sao-fln-latam-6dez26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "description": "O Latam Pass está com voos de São Paulo para Florian��polis (e vice-versa) a partir de 3 mil milhas o trecho, mais taxas aeroportuárias. Os voos estão disponíveis para viajar entre fevereiro e junh... <a href=\"https://www.melhoresdestinos.com.br/milhas/voos-sao-fln-latam-6dez26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "latam",
     "startDate": "2026-12-06",
     "endDate": null,
