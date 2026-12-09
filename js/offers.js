@@ -4,7 +4,7 @@
    ============================================ */
 
 const LIVE_OFFERS_METADATA = {
-  lastUpdated: "2026-12-08T12:29:00.598Z",
+  lastUpdated: "2026-12-09T00:24:07.402Z",
   status: "success",
   currentMarketPrices: {
   "latam": 23,
@@ -20,6 +20,72 @@ const LIVE_OFFERS_METADATA = {
 const LIVE_OFFERS = [
   {
     "id": "auto_20261208_0",
+    "title": "Às 19h tem cupom Mercado Livre: garanta R$ 40 OFF em todo o site!",
+    "description": "De olho no relógio! ⏰ O Mercado Livre vai liberar um novo cupom de desconto de R$ 40 OFF válido para todo o site, e o esquema você já conhece: basta resgatar o cupom a partir das 19h de hoje (08/12... <a href=\"https://www.melhorescartoes.com.br/cupom-resgate-19h-mercado-livre-08dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "",
+    "startDate": "2026-12-08",
+    "endDate": null,
+    "image": "/_emdash/api/media/file/01M9BR7C0F1R154MY51P277T6Z.01M9BR7D0JNMNXQHRGPKWBPDMB.png",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261208_2",
+    "title": "Cupom Magalu! Economize até R$ 300 OFF com 3 descontos disponíveis!",
+    "description": "Os clássicos cupons da Magalu estão de volta! 💙 A loja renovou os códigos que garantem descontos de R$ 100, R$ 200 e até R$ 300 OFF! Essa pode ser uma ótima oportunidade para comprar aquele produt... <a href=\"https://www.melhorescartoes.com.br/cupons-magalu-ate-300-off-08dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "",
+    "startDate": "2026-12-08",
+    "endDate": null,
+    "image": "",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261208_4",
+    "title": "Cupom Nike! Mais de 1.700 produtos com até 54% de desconto + 20% extra com cupom",
+    "description": "A Nike está com uma ótima oportunidade para quem deseja presentear (ou se presentear) neste fim de ano! 🎁✔️ São mais de 1.700 opções de tênis, roupas e acessórios esportivos com até 54% OFF. E o m... <a href=\"https://www.melhorescartoes.com.br/cupom-nike-ate-54-off-mais-20-extra-09dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "",
+    "startDate": "2026-12-08",
+    "endDate": null,
+    "image": "https://imgnike-a.akamaihd.net/768x768/081004IDA10.jpg",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261208_5",
+    "title": "Só até as 13h! Cupom Mercado Livre oferece R$ 100 OFF no site todo",
+    "description": "Pintou cupom novo no Mercado Livre nesta terça-feira. O site liberou um desconto de R$ 100 para usar no site todo, válido em compras a partir de R$ 999. Clique no link da tabela abaixo para acessar... <a href=\"https://www.melhorescartoes.com.br/cupom-mercado-livre-12h-08dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "",
+    "startDate": "2026-12-08",
+    "endDate": null,
+    "image": "",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261208_6",
+    "title": "Voando pro Pará! Voos de São Paulo para Belém a partir de 8 mil milhas o trecho",
+    "description": "O Latam Pass está com voos de São Paulo para Belém a partir de 8 mil milhas o trecho, mais taxas aeroportuárias, em voo direto. A tarifa está disponível para viajar nos meses de fevereiro, março, a... <a href=\"https://www.melhoresdestinos.com.br/milhas/voos-sao-bel-latam-dez26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "latam",
+    "startDate": "2026-12-08",
+    "endDate": null,
+    "image": "",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261208_7",
+    "title": "11 pontos por dólar! Banco do Brasil aumenta pontuação do cartão Visa Infinite Private em compras internacionais",
+    "description": "O Banco do Brasil Visa Infinite Private foi lançado oficialmente no último dia 7 de dezembro e já estreou com pontuação turbinada. Por tempo limitado, o cartão vai oferecer até 11 pontos por dólar ... <a href=\"https://www.melhorescartoes.com.br/cartao-bb-visa-infinite-private-aumento-pontuacao-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "",
+    "startDate": "2026-12-08",
+    "endDate": null,
+    "image": "/_emdash/api/media/file/wp-content/uploads/2026/11/cartao-bb-visa-infinite-private.jpg",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261208_8",
     "title": "Alô, rubro-negros! Camisa Flamengo III 26/27 por apenas R$ 159 com cupom em até 2x sem juros",
     "description": "Alô, Nação! É hora de garantir o look novo para acompanhar os jogos do Mengão na próxima temporada. Na Netshoes, a camisa 3 do Flamengo, modelo 26/27, está saindo por apenas R$ 159,99 com cupom na ... <a href=\"https://www.melhorescartoes.com.br/cupom-camisa-flamengo-08dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "",
@@ -30,79 +96,13 @@ const LIVE_OFFERS = [
     "isAuto": true
   },
   {
-    "id": "auto_20261208_1",
+    "id": "auto_20261208_9",
     "title": "8 novos cupons! Mercado Livre oferece até 30% de desconto para comprar hoje",
     "description": "O Mercado Livre liberou um pacotão de cupons! São 8 novos descontos com até 30% OFF para você economizar em compras nesta terça-feira. Clique nos links da tabela abaixo para copiar os códigos ou ac... <a href=\"https://www.melhorescartoes.com.br/cupom-mercado-livre-9h-08dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "",
     "startDate": "2026-12-08",
     "endDate": null,
     "image": "",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261208_2",
-    "title": "Novos cupons! Ganhe até R$ 560 de desconto em compras no AliExpress",
-    "description": "Aproveite agora mesmo descontos de até R$ 560 em compras no AliExpress. Para economizar, é simples: monte o carrinho, ative o código correspondente ao valor mínimo indicado na tabela e pronto! Conf... <a href=\"https://www.melhorescartoes.com.br/cupons-aliexpress-07dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "",
-    "startDate": "2026-12-08",
-    "endDate": null,
-    "image": "",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261208_3",
-    "title": "Últimos dias! Até 80 mil pontos de bônus ao pedir o cartão Azul Itaú",
-    "description": "Últimos dias para você pedir o cartão Azul Itaú com até 80 mil pontos de bônus! A promoção vale para cartões solicitados até o dia 12/12. A maior bonificação é válida para as versões Skyline Master... <a href=\"https://www.melhorescartoes.com.br/ultimos-dias-cartao-azul-80k-bonus-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "azul",
-    "startDate": "2026-12-08",
-    "endDate": "2026-12-12",
-    "image": "/_emdash/api/media/file/01M8PFEPJZ2S5KSN28ZG1YH10S.01M8PFEQ8MHW1HV6F3SCZF5CH4.png",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261208_4",
-    "title": "Promoções de milhas, cartões, cashback e cupons válidas hoje!",
-    "description": "Confira um resumo das ofertas de milhas e cartões de crédito publicadas no Melhores Cartões que estão válidas hoje. O post Promoções de milhas, cartões, cashback e cupons válidas hoje! apareceu pri... <a href=\"https://www.melhorescartoes.com.br/resumo-promocoes-cartoes-credito-milhas-pontos-cashback.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "",
-    "startDate": "2026-12-08",
-    "endDate": null,
-    "image": "",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261208_5",
-    "title": "Cidade do Cabo! Voos diretos com bagagem a partir de 77 mil milhas Smiles o trecho",
-    "description": "A Smiles está com voos diretos de São Paulo para a Cidade do Cabo, na África do Sul, a partir de 77 mil milhas o trecho, mais taxas aeroportuárias. Os voos são operados pela parceira South African ... <a href=\"https://www.melhoresdestinos.com.br/milhas/voos-sa0-cpt-smiles-dez26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "smiles",
-    "startDate": "2026-12-08",
-    "endDate": null,
-    "image": "",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261207_6",
-    "title": "Latam Pass tem voos de São Paulo para Miami a partir de 43 mil milhas o trecho",
-    "description": "O Latam Pass está com voos de São Paulo para Nova York a partir de 43 mil milhas o trecho, mais taxas aeroportuárias, com opção de voo direto. A tarifa está disponível para viajar em fevereiro de 2... <a href=\"https://www.melhoresdestinos.com.br/milhas/voos-sao-mia-latam-dez26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "latam",
-    "startDate": "2026-12-07",
-    "endDate": null,
-    "image": "",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261207_8",
-    "title": "Resgate às 19h! Mercado Livre vai liberar novo cupom com R$ 40 OFF no site todo — saiba como aproveitar!",
-    "description": "Já prepara o carrinho! 🤩 Às 19h, o Mercado Livre vai liberar mais um cupom que garante R$ 40 OFF em compras acima de R$ 199 em todo o site! Aproveite para separar seus produtos favoritos e garanti... <a href=\"https://www.melhorescartoes.com.br/resgate-as-19h-cupom-mercado-livre-site-todo-07dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "",
-    "startDate": "2026-12-07",
-    "endDate": null,
-    "image": "/_emdash/api/media/file/01M995ZFW38JVCFHW7WB5XN63K.01M995ZGM8B6B36MHV28GBY6SW.png",
     "active": true,
     "isAuto": true
   }
