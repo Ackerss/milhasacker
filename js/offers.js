@@ -4,7 +4,7 @@
    ============================================ */
 
 const LIVE_OFFERS_METADATA = {
-  lastUpdated: "2026-12-10T04:44:42.365Z",
+  lastUpdated: "2026-12-10T21:29:39.568Z",
   status: "success",
   currentMarketPrices: {
   "latam": 23,
@@ -19,101 +19,101 @@ const LIVE_OFFERS_METADATA = {
 
 const LIVE_OFFERS = [
   {
-    "id": "auto_20261209_0",
-    "title": "Últimas horas! Azul Fidelidade oferece até 100% de bônus na transferência de pontos Inter Loop",
-    "description": "Últimas horas para aproveitar a promoção do Azul Fidelidade, que está oferecendo até 100% de bônus nas transferências de pontos do Inter Loop para o programa. Quem fizer a primeira transferência en... <a href=\"https://www.melhorescartoes.com.br/azul-fidelidade-inter-loop-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "azul",
-    "startDate": "2026-12-09",
-    "endDate": null,
-    "image": "/_emdash/api/media/file/01M9874QFD6T0A5RMK6WFE9WJY.01M9874RDBEY5QHPVCCAGVSTBJ.png",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261209_1",
-    "title": "Milheiro Smiles a partir de R$ 15,55 enviando pontos UAU Caixa mais dinheiro com bônus",
-    "description": "A Smiles está com uma promoção válida até amanhã, 10 de dezembro, que oferece até 80% de bônus na transferência de pontos do cartão de crédito, exceto Esfera (confira aqui). E uma forma de gerar po... <a href=\"https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-uau-caixa-smiles-9dez26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "esfera",
-    "startDate": "2026-12-09",
-    "endDate": null,
-    "image": "",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261209_2",
-    "title": "Só hoje! Latam Pass tem voos com até 30% OFF - trechos a partir de 3.332 milhas",
-    "description": "A Latam está com uma promoção que oferece voos com até 30% de desconto. Encontramos trechos a partir de 3.332 milhas mais taxas aeroportuárias. O menor valor é para viajar entre Fortaleza e Juazeir... <a href=\"https://www.melhoresdestinos.com.br/milhas/promo-latam-9dez26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "id": "auto_20261210_0",
+    "title": "Compre na Shopee e ganhe 500 milhas Latam Pass",
+    "description": "O Latam Pass está oferecendo 500 milhas extras para quem fizer uma compra de R$ 50 ou mais na Shopee e pagar com o cartão LATAM Pass Itaú cadastrado na Shopee Pay, a carteira digital da plataforma.... <a href=\"https://www.melhorescartoes.com.br/latam-pass-shopee-500-milhas-gratis-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "latam",
-    "startDate": "2026-12-09",
+    "startDate": "2026-12-10",
+    "endDate": null,
+    "image": "/_emdash/api/media/file/01M9B7ZTAZSHJS7J82GZJRTRAD.01M9B7ZV51DB4JN3TM0C5610FE.png",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261210_1",
+    "title": "Bom demais! Voos da Latam para Navegantes a partir de 3.952 milhas o trecho - datas nas férias de janeiro!",
+    "description": "Ótimo preço para visitar as praias badaladas de Balneário Camboriú e ainda se divertir muito no Beto Carrero! Encontramos passagens aéreas para Navegantes, em Santa Catarina, a partir de 3.952 milh... <a href=\"https://www.melhoresdestinos.com.br/milhas/voos-latam-navegantes-dez26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "latam",
+    "startDate": "2026-12-10",
     "endDate": null,
     "image": "",
     "active": true,
     "isAuto": true
   },
   {
-    "id": "auto_20261209_3",
-    "title": "Ganhe até 14 pontos Azul por real em compras no Magalu e Renner",
-    "description": "O Azul Fidelidade está com duas ofertas para turbinar o saldo de pontos em compras nas lojas Magalu e Renner. Boa oportunidade para garantir os presentes de Natal e amigo secreto. As duas ofertas s... <a href=\"https://www.melhorescartoes.com.br/azul-magalu-renner-14-pontos-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "id": "auto_20261210_2",
+    "title": "Ganhe 15% de cashback na compra de créditos do Outback e do Madero",
+    "description": "O PicPay está oferecendo 15% de cashback na compra de créditos do Outback e do Madero. Não há informações sobre a validade da oferta, mas pode esgotar a qualquer momento. Veja como aproveitar: Para... <a href=\"https://www.melhorescartoes.com.br/picpay-outback-madero-15-cashback-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "",
+    "startDate": "2026-12-10",
+    "endDate": null,
+    "image": "/_emdash/api/media/file/01M9GRM21HVSYYKX195SQSNVAD.01M9GRM2R8DEE9MT5GRNJ22JV0.png",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261210_3",
+    "title": "AO VIVO! O que esperar do mundo das milhas aéreas em 2027?",
+    "description": "O ano de 2026 foi marcado por muitas mudanças no universo das milhas aéreas. Novas regras nos programas de fidelidade, mudanças nos benefícios dos cartões de crédito e novas oportunidades fizeram c... <a href=\"https://www.melhoresdestinos.com.br/o-que-esperar-das-milhas-em-2027-live.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "",
+    "startDate": "2026-12-10",
+    "endDate": null,
+    "image": "",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261210_5",
+    "title": "Uruguai barato! Passagens para Punta del Este a partir de 7 mil pontos Azul o trecho",
+    "description": "Tá barato viajar para o Uruguai! Encontramos passagens aéreas para a Punta del Este a partir de 7.120 pontos Azul o trecho + taxas, saindo de Porto Alegre e São Paulo. Encontramos poucas datas disp... <a href=\"https://www.melhoresdestinos.com.br/milhas/voos-azul-punta-uruguai-dez26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "azul",
-    "startDate": "2026-12-09",
-    "endDate": null,
-    "image": "/_emdash/api/media/file/01M9DHBDE38XMSRK93WGYW6MJT.01M9DHBEDTAD7V3KWXCH96T5SV.png",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261209_4",
-    "title": "Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
-    "description": "A Smiles está oferecendo até 80% de bônus na transferência de pontos do cartão de crédito, válido para todos os parceiros, EXCETO a Esfera. A oferta é válida até as 23h59 de amanhã, 10 de dezembro.... <a href=\"https://www.melhorescartoes.com.br/smiles-80-bonus-cartoes-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "esfera",
-    "startDate": "2026-12-09",
-    "endDate": null,
-    "image": "/_emdash/api/media/file/01M9DGJ34J6T99J0FKBKKVFC3Z.01M9DGJ3T9G7772AQDGAX0QCS5.png",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261209_5",
-    "title": "Cupom Shell Box: ganhe R$ 0,10 de desconto por litro no abastecimento",
-    "description": "Quarta-feira chegou e o cupom do Shell Box tá liberado! O código SVPDAY oferece R$ 0,10 de desconto por litro no abastecimento com combustíveis aditivados Shell V-Power – limitado a R$ 7. O cupom é... <a href=\"https://www.melhorescartoes.com.br/cupom-shell-box-7-off-9dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "",
-    "startDate": "2026-12-09",
-    "endDate": null,
-    "image": "/cdn-cgi/image/width=1480,format=auto,fit=scale-down,onerror=redirect/wp-content/uploads/2026/07/shell-box-cupom-jul26.jpg",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261209_6",
-    "title": "Seja rápido! Ganhe até R$ 120 OFF no site todo com cupom Mercado Livre - são 5 novos descontos!",
-    "description": "Quarta-feira com muitas oportunidades de economia no Mercado Livre! 🙌 O site liberou 5 novos cupons, com destaque para os descontos de R$ 20, R$ 50 e R$ 120 válidos na compra de qualquer produto. ... <a href=\"https://www.melhorescartoes.com.br/cupom-mercado-livre-9h-09dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "",
-    "startDate": "2026-12-09",
-    "endDate": null,
-    "image": "/_emdash/api/media/file/01M9D96SGATVZGP15X2N6X9T5R.01M9D96T9AFZ51CC0Q3NVH8N4C.jpeg",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261209_7",
-    "title": "Promoções de milhas, cartões, cashback e cupons válidas hoje!",
-    "description": "Confira um resumo das ofertas de milhas e cartões de crédito publicadas no Melhores Cartões que estão válidas hoje. O post Promoções de milhas, cartões, cashback e cupons válidas hoje! apareceu pri... <a href=\"https://www.melhorescartoes.com.br/resumo-promocoes-cartoes-credito-milhas-pontos-cashback.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "",
-    "startDate": "2026-12-09",
+    "startDate": "2026-12-10",
     "endDate": null,
     "image": "",
     "active": true,
     "isAuto": true
   },
   {
-    "id": "auto_20261208_8",
-    "title": "Às 19h tem cupom Mercado Livre: garanta R$ 40 OFF em todo o site!",
-    "description": "De olho no relógio! ⏰ O Mercado Livre vai liberar um novo cupom de desconto de R$ 40 OFF válido para todo o site, e o esquema você já conhece: basta resgatar o cupom a partir das 19h de hoje (08/12... <a href=\"https://www.melhorescartoes.com.br/cupom-resgate-19h-mercado-livre-08dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "",
-    "startDate": "2026-12-08",
+    "id": "auto_20261210_6",
+    "title": "Azul e Premmia: ganhe até 120% de bônus na transferência de pontos - milheiro a partir de R$ 15,32",
+    "description": "A promoção entre Azul Fidelidade e Premmia voltou! Eles estão oferecendo até 120% de bônus na troca de pontos Premmia por pontos Azul Fidelidade. A promoção oferece três opções de resgate, com milh... <a href=\"https://www.melhorescartoes.com.br/azul-premmia-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "azul",
+    "startDate": "2026-12-10",
     "endDate": null,
-    "image": "/_emdash/api/media/file/01M9BR7C0F1R154MY51P277T6Z.01M9BR7D0JNMNXQHRGPKWBPDMB.png",
+    "image": "/_emdash/api/media/file/01M9GJ9QJX5JTCDFW33R471MC5.01M9GJ9RKBF4B3BA2E9ECTN9C8.png",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261210_7",
+    "title": "Economize no Mercado Livre: 15% OFF em itens para casa e esportes com descontos de até R$ 160!",
+    "description": "Tem mais oportunidade de economizar no Mercado Livre nesta quinta! A plataforma acabou de soltar dois novos cupons de 15% OFF: um para compras de produtos para casa, com economia de até R$ 40, e ou... <a href=\"https://www.melhorescartoes.com.br/cupons-mercado-livre-15h-10dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "",
+    "startDate": "2026-12-10",
+    "endDate": null,
+    "image": "",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261210_8",
+    "title": "Azul Fidelidade oferece até 16 pontos por real em compras na Netshoes",
+    "description": "O Azul Fidelidade está oferecendo até 16 pontos por real em compras na Netshoes. Os assinantes do Clube Azul recebem a maior pontuação, enquanto os demais clientes recebem 12 pontos por real. A ofe... <a href=\"https://www.melhorescartoes.com.br/azul-netshoes-16-pontos-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "azul",
+    "startDate": "2026-12-10",
+    "endDate": null,
+    "image": "/_emdash/api/media/file/01M9G26SBWDR7EN6AQ4P4G59SZ.01M9G26T0KYEYB12AEM1JBR87A.png",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261210_9",
+    "title": "Cupons 12.12 Amazon! Economize até 40% em compras com 48 cupons já ativos",
+    "description": "Já tá liberado economizar na última data dupla do ano! Isso porque a Amazon já liberou cupons de desconto de até 40% OFF em diversas categorias de produtos. O destaque, porém, deve ser dado para o ... <a href=\"https://www.melhorescartoes.com.br/cupons-amazon-12do12.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "",
+    "startDate": "2026-12-10",
+    "endDate": null,
+    "image": "",
     "active": true,
     "isAuto": true
   }
