@@ -4,7 +4,7 @@
    ============================================ */
 
 const LIVE_OFFERS_METADATA = {
-  lastUpdated: "2026-12-17T14:42:13.707Z",
+  lastUpdated: "2026-12-17T20:04:45.365Z",
   status: "success",
   currentMarketPrices: {
   "latam": 23,
@@ -19,86 +19,42 @@ const LIVE_OFFERS_METADATA = {
 
 const LIVE_OFFERS = [
   {
-    "id": "auto_20261217_0",
-    "title": "Azul tem voos de São Paulo para Porto Alegre a partir de R$ 87 ou 6.580 pontos o trecho mais taxas",
-    "description": "O Azul Fidelidade está com voos de São Paulo para Porto Alegre a partir de 6.580 pontos o trecho, mais taxas aeroportuárias. A tarifa está disponível para viajar em fevereiro de 2027. Os valores ab... <a href=\"https://www.melhoresdestinos.com.br/milhas/voos-sao-poa-azul-dez26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "azul",
-    "startDate": "2026-12-17",
-    "endDate": null,
-    "image": "",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261217_1",
-    "title": "Milheiro Smiles a partir de R$ 15,55 enviando pontos UAU Caixa mais dinheiro com bônus",
-    "description": "A Smiles está com uma promoção válida até amanhã, 18 de dezembro, que oferece até 80% de bônus na transferência de pontos do cartão de crédito, exceto Esfera (confira aqui). E uma forma de gerar po... <a href=\"https://www.melhoresdestinos.com.br/milhas/pontos-dinheiro-uau-caixa-smiles-17dez26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "esfera",
-    "startDate": "2026-12-17",
-    "endDate": null,
-    "image": "",
-    "active": true,
-    "isAuto": true
-  },
-  {
     "id": "auto_20261217_2",
-    "title": "Bom demais! Crie sua conta global ARQ e ganhe 10 mil pontos Livelo ao converter US$ 100 dólares digitais",
-    "description": "Alerta de ótima oportunidade para acumular milhas e economizar na sua viagem ou em compras internacionais! A conta global ARQ (antiga DollarApp) lançou uma excelente oferta que garante 10 mil ponto... <a href=\"https://www.melhorescartoes.com.br/bom-demais-arq-livelo-10.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "livelo",
+    "title": "Continua em 2027! Cartão Latam Pass Itaú oferece 50% de milhas extras para clientes do clube",
+    "description": "Boa notícia para quem tem o cartão Latam Pass Itaú! A promoção de pontuação turbinada foi prorrogada mais uma vez. Agora, os assinantes do Clube Latam Pass poderão acumular 50% de milhas extras nas... <a href=\"https://www.melhorescartoes.com.br/cartoes-latam-pass-50-milhas-bonus-clube-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "latam",
     "startDate": "2026-12-17",
     "endDate": null,
-    "image": "https://www.melhoresdestinos.com.br/wp-content/uploads/2026/11/arq-conta-global.webp",
+    "image": "/_emdash/api/media/file/wp-content/uploads/2026/11/cartoes-latam-pass-capa-02.jpg",
     "active": true,
     "isAuto": true
   },
   {
     "id": "auto_20261217_3",
-    "title": "Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
-    "description": "A Smiles está oferecendo até 80% de bônus na transferência de pontos do cartão de crédito, válido para todos os parceiros, EXCETO a Esfera. A oferta é válida até as 23h59 do dia 18 de dezembro. Par... <a href=\"https://www.melhorescartoes.com.br/smiles-80-bonus-bancos-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "esfera",
+    "title": "Ganhe até 15% de cashback na compra de créditos do Outback e Uber",
+    "description": "O PicPay e o Inter estão oferecendo cashback na compra de créditos do Outback e Uber. As ofertas são válidas por tempo limitado e podem ajudar a reduzir o valor gasto nas próximas refeições e saída... <a href=\"https://www.melhorescartoes.com.br/inter-picpay-15-cashback-uber-outback-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "",
     "startDate": "2026-12-17",
     "endDate": null,
-    "image": "/_emdash/api/media/file/01MA23C8HHNYG1HCQH63RXKA9M.01MA23C95VK43QS708K5EAQCZR.png",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261217_5",
-    "title": "Canadá! Voos da American Airlines para Toronto a partir de 71 mil milhas Smiles o trecho",
-    "description": "A Smiles está com promoção de passagens aéreas para Toronto, no Canadá, a partir de 71.600 milhas Smiles o trecho + taxas, saindo do Aeroporto de Guarulhos, em São Paulo. São voos da American Airli... <a href=\"https://www.melhoresdestinos.com.br/milhas/voos-american-airlines-smiles-toronto-dez26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "smiles",
-    "startDate": "2026-12-17",
-    "endDate": null,
-    "image": "",
+    "image": "/_emdash/api/media/file/01MA2KVKY3YYMJG1P7NQ32HA8K.01MA2KVMME52PYYY97F000QE29.png",
     "active": true,
     "isAuto": true
   },
   {
     "id": "auto_20261217_6",
-    "title": "Azul Fidelidade e Renner: ganhe até 11 pontos por real em compras",
-    "description": "O Azul Fidelidade está oferecendo até 11 pontos por real para assinantes do Clube Azul em compras nas lojas Renner. Demais clientes recebem até 6 pontos por real. A promoção é válida até domingo, 2... <a href=\"https://www.melhorescartoes.com.br/azul-renner-11-pontos-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "title": "Ganhe até 11 pontos Azul por real em compras no Magalu",
+    "description": "O Azul Fidelidade está oferecendo até 11 pontos por real em compras no parceiro Magalu. A oferta é válida até segunda-feira, 21 de dezembro, para compras realizadas no site da parceria. Os assinant... <a href=\"https://www.melhorescartoes.com.br/azul-magalu-11-pontos-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "azul",
     "startDate": "2026-12-17",
     "endDate": null,
-    "image": "/_emdash/api/media/file/01MA20770V70TM11MBRW7GM8R8.01MA2077NGHY5XQY62XJ920B9X.png",
+    "image": "/_emdash/api/media/file/01MA23JRCSFTWM33TSR90V7RZ5.01MA23JS8753A4N07PZ5DQH4N1.png",
     "active": true,
     "isAuto": true
   },
   {
-    "id": "auto_20261217_7",
-    "title": "Novos cupons Mercado Livre: até R$ 220 OFF em TVs e celulares e mais 6 outros descontos",
-    "description": "Corra e aproveite, o Mercado Livre liberou uma chuva de cupons! Ao todo, são sete descontos novos, sendo dois deles para resgate e os outros cinco com código para ativação. Confira as regras e econ... <a href=\"https://www.melhorescartoes.com.br/cupom-mercado-livre-9h-17dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "",
-    "startDate": "2026-12-17",
-    "endDate": null,
-    "image": "",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261217_9",
-    "title": "Promoções de milhas, cartões, cashback e cupons válidas hoje!",
-    "description": "Confira um resumo das ofertas de milhas e cartões de crédito publicadas no Melhores Cartões que estão válidas hoje. O post Promoções de milhas, cartões, cashback e cupons válidas hoje! apareceu pri... <a href=\"https://www.melhorescartoes.com.br/resumo-promocoes-cartoes-credito-milhas-pontos-cashback.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "id": "auto_20261217_8",
+    "title": "Até R$ 100 OFF! Cupom Mercado Livre para assinantes Meli+ vale em mais de 10 mil produtos de tecnologia",
+    "description": "Celulares, notebooks, videogames, eletrodomésticos e muito mais estão com desconto extra no Mercado Livre! A plataforma acaba de liberar um cupom exclusivo para assinantes Meli+, que garante até R$... <a href=\"https://www.melhorescartoes.com.br/cupom-mercado-livre-100-off-17dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "",
     "startDate": "2026-12-17",
     "endDate": null,
