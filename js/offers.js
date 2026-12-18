@@ -4,7 +4,7 @@
    ============================================ */
 
 const LIVE_OFFERS_METADATA = {
-  lastUpdated: "2026-12-18T07:25:54.091Z",
+  lastUpdated: "2026-12-18T14:28:16.984Z",
   status: "success",
   currentMarketPrices: {
   "latam": 23,
@@ -19,7 +19,62 @@ const LIVE_OFFERS_METADATA = {
 
 const LIVE_OFFERS = [
   {
-    "id": "auto_20261217_1",
+    "id": "auto_20261218_0",
+    "title": "Azul oferece até 20% de desconto em resgates de passagens nacionais com pontos",
+    "description": "O Azul Fidelidade está com mais uma oferta antecipada da Azul Friday! O programa está oferecendo até 20% de desconto no resgate de passagens nacionais com pontos, conforme a categoria do cartão. O ... <a href=\"https://www.melhoresdestinos.com.br/milhas/azul-desconto-passagens-nacionais-20-off-dez26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "azul",
+    "startDate": "2026-12-18",
+    "endDate": null,
+    "image": "",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261218_1",
+    "title": "Últimos dias! Promoção da Nomad tem dólar ou euro com taxa zero para novos clientes",
+    "description": "Últimos dias para aproveitar a super promoção da Nomad, que oferece taxa de conversão e encargos zero para novos clientes. Para aproveitar, basta abrir uma conta através do link da oferta, utilizan... <a href=\"https://www.melhoresdestinos.com.br/promocao/promocao-nomad-taxa-zero-18dez26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "",
+    "startDate": "2026-12-18",
+    "endDate": null,
+    "image": "",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261218_2",
+    "title": "Sextou! Ganhe 5% de cashback em abastecimentos com Shell Box",
+    "description": "Sexta-feira chegou, o dia oficial de encher o tanque! E hoje tem logo duas ofertas ativas para aproveitar! São até 5% de cashback no Inter e PicPay, válidas por tempo limitado. Confira a seguir! O ... <a href=\"https://www.melhorescartoes.com.br/shell-box-cashback-5-inter-picpay-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "",
+    "startDate": "2026-12-18",
+    "endDate": null,
+    "image": "/_emdash/api/media/file/01MA4FE42GMCQT6E0BB7CPJEHV.01MA4FE4PKT98BZ3TM2HMY2R2K.jpg",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261218_3",
+    "title": "Dia de Cupons na Shopee! Aproveite até R$ 80 OFF no site todo - são 7 novos descontos!",
+    "description": "Ótimo dia para quem vai comprar na Shopee! A loja liberou 7 novos cupons, sendo 5 para comprar no site todo, com até R$ 80 OFF, um desconto de R$ 25 para pedidos acima de R$ 100 em produtos com ent... <a href=\"https://www.melhorescartoes.com.br/dia-de-cupons-shopee-18dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "",
+    "startDate": "2026-12-18",
+    "endDate": null,
+    "image": "",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261218_6",
+    "title": "Promoções de milhas, cartões, cashback e cupons válidas hoje!",
+    "description": "Confira um resumo das ofertas de milhas e cartões de crédito publicadas no Melhores Cartões que estão válidas hoje. O post Promoções de milhas, cartões, cashback e cupons válidas hoje! apareceu pri... <a href=\"https://www.melhorescartoes.com.br/resumo-promocoes-cartoes-credito-milhas-pontos-cashback.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "",
+    "startDate": "2026-12-18",
+    "endDate": null,
+    "image": "",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261217_8",
     "title": "Pink Hour! Assine o Clube Livelo e acumule 25.000 pontos em 1 ano – milheiro a partir de R$ 21,56",
     "description": "Começou mais uma Pink Hour! E o Clube Livelo está oferecendo 25.000 pontos em um ano para quem assinar o novo Clube Essencial, o mais básico e barato. A oferta é válida somente até as 23h59 dessa q... <a href=\"https://www.melhorescartoes.com.br/pink-hour-clube-livelo-25k-pontos-17dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "livelo",
@@ -30,46 +85,13 @@ const LIVE_OFFERS = [
     "isAuto": true
   },
   {
-    "id": "auto_20261217_2",
+    "id": "auto_20261217_9",
     "title": "Voltou! Ganhe 5% de cashback em abastecimentos com Shell Box",
     "description": "O PicPay começou a semana com oferta para economizar no combustível e vai terminar do mesmo jeito! Está de volta a promoção que oferece 5% de cashback em abastecimentos com qualquer tipo de combust... <a href=\"https://www.melhorescartoes.com.br/voltou-shell-box-5-cashback-picpay-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "",
     "startDate": "2026-12-17",
     "endDate": null,
     "image": "/_emdash/api/media/file/01MA2WRK1B38YY0N5BH273BAM0.01MA2WRMK2ND67CBMTMJ9VRXN0.jpg",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261217_5",
-    "title": "Continua em 2027! Cartão Latam Pass Itaú oferece 50% de milhas extras para clientes do clube",
-    "description": "Boa notícia para quem tem o cartão Latam Pass Itaú! A promoção de pontuação turbinada foi prorrogada mais uma vez. Agora, os assinantes do Clube Latam Pass poderão acumular 50% de milhas extras nas... <a href=\"https://www.melhorescartoes.com.br/cartoes-latam-pass-50-milhas-bonus-clube-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "latam",
-    "startDate": "2026-12-17",
-    "endDate": null,
-    "image": "/_emdash/api/media/file/wp-content/uploads/2026/11/cartoes-latam-pass-capa-02.jpg",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261217_6",
-    "title": "Ganhe até 15% de cashback na compra de créditos do Outback e Uber",
-    "description": "O PicPay e o Inter estão oferecendo cashback na compra de créditos do Outback e Uber. As ofertas são válidas por tempo limitado e podem ajudar a reduzir o valor gasto nas próximas refeições e saída... <a href=\"https://www.melhorescartoes.com.br/inter-picpay-15-cashback-uber-outback-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "",
-    "startDate": "2026-12-17",
-    "endDate": null,
-    "image": "/_emdash/api/media/file/01MA2KVKY3YYMJG1P7NQ32HA8K.01MA2KVMME52PYYY97F000QE29.png",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261217_9",
-    "title": "Ganhe até 11 pontos Azul por real em compras no Magalu",
-    "description": "O Azul Fidelidade está oferecendo até 11 pontos por real em compras no parceiro Magalu. A oferta é válida até segunda-feira, 21 de dezembro, para compras realizadas no site da parceria. Os assinant... <a href=\"https://www.melhorescartoes.com.br/azul-magalu-11-pontos-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "azul",
-    "startDate": "2026-12-17",
-    "endDate": null,
-    "image": "/_emdash/api/media/file/01MA23JRCSFTWM33TSR90V7RZ5.01MA23JS8753A4N07PZ5DQH4N1.png",
     "active": true,
     "isAuto": true
   }
