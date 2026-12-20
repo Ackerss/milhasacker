@@ -4,7 +4,7 @@
    ============================================ */
 
 const LIVE_OFFERS_METADATA = {
-  lastUpdated: "2026-12-20T13:52:23.950Z",
+  lastUpdated: "2026-12-20T18:00:04.775Z",
   status: "success",
   currentMarketPrices: {
   "latam": 23,
@@ -52,20 +52,20 @@ const LIVE_OFFERS = [
     "isAuto": true
   },
   {
-    "id": "auto_20261219_7",
-    "title": "Novo cupom! Mercado Livre oferece 10% OFF em compras a partir de R$ 199 - exclusivo Meli+!",
-    "description": "É hora de economizar com o novo cupom do Mercado Livre! O desconto da vez é de 10% - limitado a R$ 100 - válido para assinantes Meli+, em pedidos a partir de R$ 199. Para aproveitar, basta clicar n... <a href=\"https://www.melhorescartoes.com.br/novo-cupom-mercado-livre-10-off-19dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "id": "auto_20261220_3",
+    "title": "Promoções de milhas, cartões, cashback e cupons válidas hoje!",
+    "description": "Confira um resumo das ofertas de milhas e cartões de crédito publicadas no Melhores Cartões que estão válidas hoje. O post Promoções de milhas, cartões, cashback e cupons válidas hoje! apareceu pri... <a href=\"https://www.melhorescartoes.com.br/resumo-promocoes-cartoes-credito-milhas-pontos-cashback.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "",
-    "startDate": "2026-12-19",
+    "startDate": "2026-12-20",
     "endDate": null,
     "image": "",
     "active": true,
     "isAuto": true
   },
   {
-    "id": "auto_20261219_9",
-    "title": "3 novos cupons! Ganhe até R$ 220 OFF em compras no Mercado Livre",
-    "description": "Os descontos não para no Mercado Livre! O site liberou um novo trio de cupons para você aproveitar neste sábado, com até R$ 220 OFF. Para aproveitar, é só clicar nos links da tabela abaixo para ace... <a href=\"https://www.melhorescartoes.com.br/cupom-mercado-livre-12h-19dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "id": "auto_20261219_8",
+    "title": "Novo cupom! Mercado Livre oferece 10% OFF em compras a partir de R$ 199 - exclusivo Meli+!",
+    "description": "É hora de economizar com o novo cupom do Mercado Livre! O desconto da vez é de 10% - limitado a R$ 100 - válido para assinantes Meli+, em pedidos a partir de R$ 199. Para aproveitar, basta clicar n... <a href=\"https://www.melhorescartoes.com.br/novo-cupom-mercado-livre-10-off-19dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "",
     "startDate": "2026-12-19",
     "endDate": null,
