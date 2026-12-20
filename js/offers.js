@@ -4,7 +4,7 @@
    ============================================ */
 
 const LIVE_OFFERS_METADATA = {
-  lastUpdated: "2026-12-20T00:12:37.590Z",
+  lastUpdated: "2026-12-20T07:15:06.984Z",
   status: "success",
   currentMarketPrices: {
   "latam": 23,
