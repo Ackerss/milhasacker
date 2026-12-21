@@ -4,13 +4,13 @@
    ============================================ */
 
 const LIVE_OFFERS_METADATA = {
-  lastUpdated: "2026-12-21T07:59:19.298Z",
+  lastUpdated: "2026-12-21T17:35:04.345Z",
   status: "success",
   currentMarketPrices: {
   "latam": 23,
   "smiles": 17.5,
   "azul": 13,
-  "livelo": 35,
+  "livelo": 29.93,
   "esfera": 35,
   "aadvantage": 130,
   "tap": 44
@@ -19,55 +19,66 @@ const LIVE_OFFERS_METADATA = {
 
 const LIVE_OFFERS = [
   {
-    "id": "auto_20261220_0",
-    "title": "Clube, compras e desconto! 3 ofertas da Azul que terminam hoje e ainda dá tempo de aproveitar",
-    "description": "A Azul está com 3 ofertas terminando hoje, mas que ainda dá tempo de você aproveitar! São promoções de acúmulo turbinado em compras online, para fazer upgrade do Clube Azul e um cupom de desconto v... <a href=\"https://www.melhorescartoes.com.br/ofertas-azul-terminam-hoje-20dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "azul",
-    "startDate": "2026-12-20",
-    "endDate": null,
-    "image": "/_image?href=https%3A%2F%2Fwww.melhorescartoes.com.br%2Fcdn-cgi%2Fimage%2Fwidth%3D740%2Cformat%3Dauto%2Cfit%3Dscale-down%2Conerror%3Dredirect%2F_emdash%2Fapi%2Fmedia%2Ffile%2F01M9V15FX3KRTHG9PMBR87QZMK.01M9V15GT9C0763J3K68VNRJP5.png&amp;w=1280&amp;h=391&amp;f=webp&amp;fit=cover&amp;position=center",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261220_1",
-    "title": "Até R$ 500 OFF! Confira a programação de cupons do Mercado Livre hoje - já tem desconto liberado!",
-    "description": "É domingo, mas não tem folga para os descontos no Mercado Livre. O site já liberou 2 novos cupons com 15% e 18% OFF em produtos selecionados e tem mais 5 programados até o final do dia. Confira na ... <a href=\"https://www.melhorescartoes.com.br/cupom-mercado-livre-20dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "",
-    "startDate": "2026-12-20",
-    "endDate": null,
-    "image": "/_emdash/api/media/file/01MA9KNESD87E8K708EJE6ECEM.01MA9KNFNWXFSHHCQVHSNXAS9S.jpeg",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261220_2",
-    "title": "Pontos bônus na abertura de três contas globais e mais 21 ofertas para aproveitar hoje - tem até desconto pro presente de Natal!",
-    "description": "Penúltima semana do ano começando com oportunidade de rechear os saldos das contas de milhas, com destaque para abrir as contas globais: a Nomad está oferecendo até 18 mil pontos Azul, a ARQ tem at... <a href=\"https://www.melhorescartoes.com.br/resumo-ofertas-20dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "id": "auto_20261221_0",
+    "title": "Compre pontos Livelo com 55% de desconto e mais 5% OFF no Pix – milheiro a partir de R$ 29,93",
+    "description": "A Livelo está oferecendo até 55% de desconto e +5% OFF para pagamentos via Pix na compra de pontos no programa. A promoção é válida até amanhã, 22 de dezembro. A oferta é exclusiva para assinantes ... <a href=\"https://www.melhorescartoes.com.br/livelo-pontos-55-off-5-pix-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "livelo",
-    "startDate": "2026-12-20",
+    "startDate": "2026-12-21",
+    "endDate": null,
+    "image": "/_emdash/api/media/file/01MACCYJNH1DPNR84FX9T2475A.01MACCYKBMDAXQTEA6Z3FVV2FN.jpg",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261221_4",
+    "title": "Arraial do Cabo e Búzios! Passagens aéreas para Cabo Frio por 5 mil milhas o trecho",
+    "description": "Os bons preços para viajar para a Região dos Lagos, no Rio de Janeiro, voltaram! O Latam Pass está com voos para Cabo Frio por apenas 5.251 milhas o trecho + taxas, com saídas do Aeroporto de Guaru... <a href=\"https://www.melhoresdestinos.com.br/milhas/voos-cabo-frio-latam-sp-dez26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "latam",
+    "startDate": "2026-12-21",
     "endDate": null,
     "image": "",
     "active": true,
     "isAuto": true
   },
   {
-    "id": "auto_20261220_3",
-    "title": "Promoções de milhas, cartões, cashback e cupons válidas hoje!",
-    "description": "Confira um resumo das ofertas de milhas e cartões de crédito publicadas no Melhores Cartões que estão válidas hoje. O post Promoções de milhas, cartões, cashback e cupons válidas hoje! apareceu pri... <a href=\"https://www.melhorescartoes.com.br/resumo-promocoes-cartoes-credito-milhas-pontos-cashback.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "id": "auto_20261221_5",
+    "title": "5 novos cupons! Ganhe até 35% de desconto em compras no Mercado Livre",
+    "description": "O Mercado Livre liberou 5 novos cupons para quem deseja economizar em compras no site nesta segunda-feira. Tem 35% OFF em brinquedos, 25% OFF em produtos em queima de estoque, 2 descontos de 15% em... <a href=\"https://www.melhorescartoes.com.br/3-novos-cupons-mercado-livre-21dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "",
-    "startDate": "2026-12-20",
+    "startDate": "2026-12-21",
     "endDate": null,
     "image": "",
     "active": true,
     "isAuto": true
   },
   {
-    "id": "auto_20261219_8",
-    "title": "Novo cupom! Mercado Livre oferece 10% OFF em compras a partir de R$ 199 - exclusivo Meli+!",
-    "description": "É hora de economizar com o novo cupom do Mercado Livre! O desconto da vez é de 10% - limitado a R$ 100 - válido para assinantes Meli+, em pedidos a partir de R$ 199. Para aproveitar, basta clicar n... <a href=\"https://www.melhorescartoes.com.br/novo-cupom-mercado-livre-10-off-19dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "",
-    "startDate": "2026-12-19",
+    "id": "auto_20261221_6",
+    "title": "Smiles oferece 90% de bônus na transferência de pontos para clientes selecionados",
+    "description": "A Smiles está com uma super oferta de 90% de bônus na transferência de pontos dos cartões de crédito para o programa. Mas atenção! Essa é uma promoção válida para clientes selecionados que recebera... <a href=\"https://www.melhorescartoes.com.br/bonus-smiles-selecionados-90-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "smiles",
+    "startDate": "2026-12-21",
+    "endDate": "2026-12-23",
+    "image": "/_emdash/api/media/file/01MACGQM8GZ8DDTJMW5EZQNANF.01MACGQMY0ZC5793D5RXN1PVDB.jpeg",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261221_8",
+    "title": "Jalapão! Passagens aéreas para Palmas a partir de 7 mil milhas o trecho",
+    "description": "O Latam Pass está com passagens aéreas para Palmas, no Tocantins, a partir de 7.393 milhas Latam Pass o trecho + taxas aeroportuárias. Os menores preços são com saídas de São Paulo, por 14.786 milh... <a href=\"https://www.melhoresdestinos.com.br/milhas/voos-latam-palmas-dez26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "latam",
+    "startDate": "2026-12-21",
+    "endDate": null,
+    "image": "",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261221_9",
+    "title": "Últimos dias! Abra a sua conta global ARQ e ganhe 10 mil pontos Livelo ao converter US$ 100 em dólares digitais",
+    "description": "Somente até a próxima quinta-feira você pode aproveitar esta oferta para acumular milhas e economizar na sua viagem ou em compras internacionais! O post Últimos dias! Abra a sua conta global ARQ e ... <a href=\"https://www.melhoresdestinos.com.br/promocao/ultimos-dias-crie-sua-conta-global-arq-20dez26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "livelo",
+    "startDate": "2026-12-21",
     "endDate": null,
     "image": "",
     "active": true,
