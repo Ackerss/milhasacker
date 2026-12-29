@@ -4,7 +4,7 @@
    ============================================ */
 
 const LIVE_OFFERS_METADATA = {
-  lastUpdated: "2026-12-29T14:04:55.513Z",
+  lastUpdated: "2026-12-29T21:56:53.635Z",
   status: "success",
   currentMarketPrices: {
   "latam": 23,
@@ -20,6 +20,39 @@ const LIVE_OFFERS_METADATA = {
 const LIVE_OFFERS = [
   {
     "id": "auto_20261229_0",
+    "title": "Vem aí! iFood começa a testar cartão de crédito Visa com cashback, clube e entregas grátis",
+    "description": "O iFood começou a liberar seu próprio cartão de crédito para usuários do aplicativo de delivery. Batizado de Cartão Clube Diamante, ele é oferecido pelo iFood Pago, a fintech do grupo, na bandeira ... <a href=\"https://www.melhorescartoes.com.br/vem-ai-ifood-comeca-a-testar-cartao-de-credito-visa-com-cashback-e-clube-gratis.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "",
+    "startDate": "2026-12-29",
+    "endDate": null,
+    "image": "/_emdash/api/media/file/01MB1H8BBMG6KB5TSZR1F5QN1H.01MB1H8C5SXPDQA059X43RD4JN.png",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261229_2",
+    "title": "Voos de São Paulo para Salvador a partir de R$ 202 ou 13 mil milhas Smiles o trecho mais taxas",
+    "description": "A Smiles está com ótimos preços para viajar de São Paulo para Salvador. Encontramos passagens aéreas nessa rota a partir de 13 mil milhas o trecho, mais taxas aeroportuárias, para viajar em junho d... <a href=\"https://www.melhoresdestinos.com.br/milhas/voos-sao-ssa-smiles-dez26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "smiles",
+    "startDate": "2026-12-29",
+    "endDate": null,
+    "image": "",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261229_3",
+    "title": "Cartões Mastercard Platinum terão proteção de compra e de preço e outros benefícios a partir de 2027",
+    "description": "Depois de anunciar o fim de três benefícios importantes: seguro viagem internacional, seguro para veículo de locadora e serviço de concierge (relembre aqui), os cartões Mastercard Platinum terão no... <a href=\"https://www.melhorescartoes.com.br/novos-beneficios-mastercard-platinum-2027.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "",
+    "startDate": "2026-12-29",
+    "endDate": null,
+    "image": "/_emdash/api/media/file/wp-content/uploads/2023/05/erros-cartao-credito-compras-capa.jpg",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261229_4",
     "title": "Smiles oferece até 350% de bônus na compra de milhas",
     "description": "A Smiles está oferecendo até 350% de bônus para os assinantes do Clube Smiles e/ou clientes Diamante ou Magno que comprarem milhas no programa. A oferta é válida até as 21h de 11 de janeiro de 2027... <a href=\"https://www.melhorescartoes.com.br/compra-milhas-smiles-350-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "smiles",
@@ -30,7 +63,7 @@ const LIVE_OFFERS = [
     "isAuto": true
   },
   {
-    "id": "auto_20261229_2",
+    "id": "auto_20261229_6",
     "title": "Pontos mais dinheiro: como fabricar milhas pagando mais barato",
     "description": "Entenda como funciona a estratégia de pontos mais dinheiro e veja o passo a passo para comprar milhas Azul, Latam Pass e Smiles pagando mais barato. O post Pontos mais dinheiro: como fabricar milha... <a href=\"https://www.melhorescartoes.com.br/pontos-mais-dinheiro-milhas-baratas.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "smiles",
@@ -41,7 +74,7 @@ const LIVE_OFFERS = [
     "isAuto": true
   },
   {
-    "id": "auto_20261229_3",
+    "id": "auto_20261229_7",
     "title": "É verão na C&A! Roupas e acessórios com até 50% de desconto + 20% EXTRA com cupom — peças a partir de R$ 12,79",
     "description": "O verão pede roupas leves, frescas e confortáveis para aproveitar os dias mais quentes! E, na Liquida C&A, o que não falta são opções para renovar o guarda-roupa e economizar nesta estação. São mai... <a href=\"https://www.melhorescartoes.com.br/liquida-verao-cea-ate-50-descontos-29dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "",
@@ -52,7 +85,7 @@ const LIVE_OFFERS = [
     "isAuto": true
   },
   {
-    "id": "auto_20261229_4",
+    "id": "auto_20261229_8",
     "title": "Promoções de milhas, cartões, cashback e cupons válidas hoje!",
     "description": "Confira um resumo das ofertas de milhas e cartões de crédito publicadas no Melhores Cartões que estão válidas hoje. O post Promoções de milhas, cartões, cashback e cupons válidas hoje! apareceu pri... <a href=\"https://www.melhorescartoes.com.br/resumo-promocoes-cartoes-credito-milhas-pontos-cashback.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "",
@@ -63,57 +96,13 @@ const LIVE_OFFERS = [
     "isAuto": true
   },
   {
-    "id": "auto_20261228_5",
+    "id": "auto_20261228_9",
     "title": "Má notícia! Esfera vai piorar conversão de pontos para o programa da Air France/KLM",
     "description": "O ano está acabando e tem mais uma notícia ruim para quem acumula milhas. A Esfera vai aumentar a quantidade de pontos necessária para transferências para o programa de fidelidade Flying Blue, da A... <a href=\"https://www.melhorescartoes.com.br/esfera-flying-blue-muda-conversao-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "esfera",
     "startDate": "2026-12-28",
     "endDate": null,
     "image": "/_emdash/api/media/file/wp-content/uploads/2026/06/esfera-flying-blue-jun26.png",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261228_6",
-    "title": "Muito bom! Voos diretos entre São Paulo e Fortaleza por 10 mil milhas o trecho",
-    "description": "O Latam Pass está com voos diretos de São Paulo para Fortaleza (e vice-versa) por 10 mil milhas o trecho, mais taxas aeroportuárias. Os voos estão disponíveis para viajar entre abril e junho de 202... <a href=\"https://www.melhoresdestinos.com.br/milhas/voos-sao-for-latam-28dez26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "latam",
-    "startDate": "2026-12-28",
-    "endDate": null,
-    "image": "",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261228_7",
-    "title": "Livelo oferece até 15 pontos por real em compras na Insider, Beleza na Web, Hope e mais parceiros",
-    "description": "A última semana do ano chegou e ainda dá tempo de aproveitar para acumular mais pontos na Livelo. O programa está oferecendo até 15 pontos por real em lojas parceiras como Seculus, Carrefour Mercad... <a href=\"https://www.melhorescartoes.com.br/livelo-parceiros-15-pontos-28dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "livelo",
-    "startDate": "2026-12-28",
-    "endDate": null,
-    "image": "",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261228_8",
-    "title": "Ofertas relâmpago do Mercado Livre: jogo de panelas, móveis, kit de toalhas e mais produtos com desconto!",
-    "description": "Começar o ano com a casa renovada pode custar menos com as ofertas relâmpago do Mercado Livre de hoje! A seleção inclui um conjunto de cinco panelas de indução por R$ 349,70, um kit com quatro toal... <a href=\"https://www.melhorescartoes.com.br/ofertas-relampago-mercado-livre-28dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "",
-    "startDate": "2026-12-28",
-    "endDate": null,
-    "image": "https://http2.mlstatic.com/D_NQ_NP_2X_689125-MLB117879179901_092026-F-cavalinho-pocoto-upa-upa-infantil-de-borracha-grande-marrom.webp",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261228_9",
-    "title": "Muito bom! Ganhe até 15% de cashback na compra de créditos Airbnb",
-    "description": "Oportunidade para economizar na hospedagem! o PicPay e o Inter estão oferecendo até 15% de cashback na compra de créditos Zift, que podem ser usados na troca por créditos no Airbnb e em mais de 30 ... <a href=\"https://www.melhorescartoes.com.br/picpay-inter-cashback-15-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "",
-    "startDate": "2026-12-28",
-    "endDate": null,
-    "image": "/_emdash/api/media/file/01MAYCE4Z5XQ4A5RC99J52VDWA.01MAYCE5PQCBS7KZ47QK9PQPA5.png",
     "active": true,
     "isAuto": true
   }
