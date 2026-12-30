@@ -4,7 +4,7 @@
    ============================================ */
 
 const LIVE_OFFERS_METADATA = {
-  lastUpdated: "2026-12-30T11:23:03.017Z",
+  lastUpdated: "2026-12-30T23:22:05.018Z",
   status: "success",
   currentMarketPrices: {
   "latam": 23,
@@ -19,90 +19,79 @@ const LIVE_OFFERS_METADATA = {
 
 const LIVE_OFFERS = [
   {
-    "id": "auto_20261229_0",
-    "title": "Vem aí! iFood começa a testar cartão de crédito Visa com cashback, clube e entregas grátis",
-    "description": "O iFood começou a liberar seu próprio cartão de crédito para usuários do aplicativo de delivery. Batizado de Cartão Clube Diamante, ele é oferecido pelo iFood Pago, a fintech do grupo, na bandeira ... <a href=\"https://www.melhorescartoes.com.br/vem-ai-ifood-comeca-a-testar-cartao-de-credito-visa-com-cashback-e-clube-gratis.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "",
-    "startDate": "2026-12-29",
-    "endDate": null,
-    "image": "/_emdash/api/media/file/01MB1H8BBMG6KB5TSZR1F5QN1H.01MB1H8C5SXPDQA059X43RD4JN.png",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261229_2",
-    "title": "Voos de São Paulo para Salvador a partir de R$ 202 ou 13 mil milhas Smiles o trecho mais taxas",
-    "description": "A Smiles está com ótimos preços para viajar de São Paulo para Salvador. Encontramos passagens aéreas nessa rota a partir de 13 mil milhas o trecho, mais taxas aeroportuárias, para viajar em junho d... <a href=\"https://www.melhoresdestinos.com.br/milhas/voos-sao-ssa-smiles-dez26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "id": "auto_20261230_1",
+    "title": "Voos de São Paulo para Florianópolis por R$ 83 ou 5.500 milhas Smiles o trecho mais taxas",
+    "description": "A Smiles está com ótimos preços para viajar de São Paulo para Florianópolis. Encontramos passagens aéreas nessa rota a partir de apenas 5.500 milhas o trecho, mais taxas aeroportuárias, para viajar... <a href=\"https://www.melhoresdestinos.com.br/milhas/voos-sao-fln-smiles-dez26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "smiles",
-    "startDate": "2026-12-29",
+    "startDate": "2026-12-30",
     "endDate": null,
     "image": "",
     "active": true,
     "isAuto": true
   },
   {
-    "id": "auto_20261229_3",
-    "title": "Cartões Mastercard Platinum terão proteção de compra e de preço e outros benefícios a partir de 2027",
-    "description": "Depois de anunciar o fim de três benefícios importantes: seguro viagem internacional, seguro para veículo de locadora e serviço de concierge (relembre aqui), os cartões Mastercard Platinum terão no... <a href=\"https://www.melhorescartoes.com.br/novos-beneficios-mastercard-platinum-2027.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "id": "auto_20261230_2",
+    "title": "Cupom Magalu! Economize até R$ 300 OFF com 3 descontos disponíveis!",
+    "description": "Os tradicionais cupons da Magalu voltaram! 💙 A loja liberou novamente os códigos que garantem descontos de R$ 100, R$ 200 e até R$ 300 OFF. Se você estava esperando uma boa oportunidade para garan... <a href=\"https://www.melhorescartoes.com.br/cupom-magalu-ate-300-off-30dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "",
-    "startDate": "2026-12-29",
-    "endDate": null,
-    "image": "/_emdash/api/media/file/wp-content/uploads/2023/05/erros-cartao-credito-compras-capa.jpg",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261229_4",
-    "title": "Smiles oferece até 350% de bônus na compra de milhas",
-    "description": "A Smiles está oferecendo até 350% de bônus para os assinantes do Clube Smiles e/ou clientes Diamante ou Magno que comprarem milhas no programa. A oferta �� válida até as 21h de 11 de janeiro de 202... <a href=\"https://www.melhorescartoes.com.br/compra-milhas-smiles-350-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "smiles",
-    "startDate": "2026-12-29",
-    "endDate": null,
-    "image": "/_emdash/api/media/file/wp-content/uploads/2026/08/indicador-termometro-de-milhas-smiles.jpg",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261229_6",
-    "title": "Pontos mais dinheiro: como fabricar milhas pagando mais barato",
-    "description": "Entenda como funciona a estratégia de pontos mais dinheiro e veja o passo a passo para comprar milhas Azul, Latam Pass e Smiles pagando mais barato. O post Pontos mais dinheiro: como fabricar milha... <a href=\"https://www.melhorescartoes.com.br/pontos-mais-dinheiro-milhas-baratas.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "smiles",
-    "startDate": "2026-12-29",
-    "endDate": null,
-    "image": "/_emdash/api/media/file/01MAFNMC7Q53GG6J4XYV6MWGZ5.01MAFNMCVM4T90GE8N9E6SG9DH.png",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261229_7",
-    "title": "É verão na C&A! Roupas e acessórios com até 50% de desconto + 20% EXTRA com cupom — peças a partir de R$ 12,79",
-    "description": "O verão pede roupas leves, frescas e confortáveis para aproveitar os dias mais quentes! E, na Liquida C&A, o que não falta são opções para renovar o guarda-roupa e economizar nesta estação. São mai... <a href=\"https://www.melhorescartoes.com.br/liquida-verao-cea-ate-50-descontos-29dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "",
-    "startDate": "2026-12-29",
-    "endDate": null,
-    "image": "https://cea.vtexassets.com/arquivos/ids/59412837/Foto-0.jpg?v=639280104720670000",
-    "active": true,
-    "isAuto": true
-  },
-  {
-    "id": "auto_20261229_8",
-    "title": "Promoções de milhas, cartões, cashback e cupons válidas hoje!",
-    "description": "Confira um resumo das ofertas de milhas e cartões de crédito publicadas no Melhores Cartões que estão válidas hoje. O post Promoções de milhas, cartões, cashback e cupons válidas hoje! apareceu pri... <a href=\"https://www.melhorescartoes.com.br/resumo-promocoes-cartoes-credito-milhas-pontos-cashback.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
-    "programId": "",
-    "startDate": "2026-12-29",
+    "startDate": "2026-12-30",
     "endDate": null,
     "image": "",
     "active": true,
     "isAuto": true
   },
   {
-    "id": "auto_20261228_9",
-    "title": "Má notícia! Esfera vai piorar conversão de pontos para o programa da Air France/KLM",
-    "description": "O ano está acabando e tem mais uma notícia ruim para quem acumula milhas. A Esfera vai aumentar a quantidade de pontos necessária para transferências para o programa de fidelidade Flying Blue, da A... <a href=\"https://www.melhorescartoes.com.br/esfera-flying-blue-muda-conversao-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "id": "auto_20261230_5",
+    "title": "Último dia! Smiles oferece até 80% de bônus na transferência de pontos do cartão de crédito",
+    "description": "Hoje é o último dia da promoção da Smiles e ainda dá tempo de aproveitar! O programa está oferecendo até 80% de bônus na transferência de pontos do cartão de crédito — exceto Esfera. A oferta é vál... <a href=\"https://www.melhorescartoes.com.br/ultimo-dia-smiles-80-bonus-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "esfera",
-    "startDate": "2026-12-28",
+    "startDate": "2026-12-30",
     "endDate": null,
-    "image": "/_emdash/api/media/file/wp-content/uploads/2026/06/esfera-flying-blue-jun26.png",
+    "image": "/_emdash/api/media/file/01MB3EF3YAQCRDYBJMYBMYTJVX.01MB3EF4TCQFSN4CWS8J35QZW9.png",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261230_6",
+    "title": "Arraial do Cabo e Búzios! Voos de São Paulo para Cabo Frio por 5 mil milhas o trecho",
+    "description": "O Latam Pass está com voos de São Paulo para Cabo Frio, pertinho de Arraial do Cabo e de Búzios, por apenas 5 mil milhas o trecho, mais taxas aeroportuárias. A tarifa está disponível para viajar em... <a href=\"https://www.melhoresdestinos.com.br/milhas/voos-sao-cfb-latam-dez26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "latam",
+    "startDate": "2026-12-30",
+    "endDate": null,
+    "image": "",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261230_7",
+    "title": "Ganhe até R$ 7 OFF ao abastecer com cupom Shell Box",
+    "description": "Em clima de Ano Novo e pronto pra pegar a estrada? Aproveite para abastecer com Shell Box usando o código SVPDAY que oferece R$ 0,10 de desconto por litro no abastecimento com combustíveis aditivad... <a href=\"https://www.melhorescartoes.com.br/shell-box-cupom-desconto-30dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "",
+    "startDate": "2026-12-30",
+    "endDate": null,
+    "image": "/_image?href=https%3A%2F%2Fwww.melhorescartoes.com.br%2Fcdn-cgi%2Fimage%2Fwidth%3D740%2Cformat%3Dauto%2Cfit%3Dscale-down%2Conerror%3Dredirect%2F_emdash%2Fapi%2Fmedia%2Ffile%2F01M9ZC0MESZN5VZ2AHNQ3GKMD6.01M9ZC0N52JYBFGKTYTM0BWT41.png&amp;w=1024&amp;h=605&amp;f=webp&amp;fit=cover&amp;position=center",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261230_8",
+    "title": "Jalapão! Voos diretos da Latam de São Paulo para Palmas por 7 mil milhas o trecho",
+    "description": "O Latam Pass está com voos diretos de São Paulo para Palmas a partir de 7 mil milhas o trecho, mais taxas aeroportuárias. A tarifa está disponível para viajar em abril, maio, junho, julho, setembro... <a href=\"https://www.melhoresdestinos.com.br/milhas/voos-sao-pmw-latam-pass-dez26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "latam",
+    "startDate": "2026-12-30",
+    "endDate": null,
+    "image": "",
+    "active": true,
+    "isAuto": true
+  },
+  {
+    "id": "auto_20261230_9",
+    "title": "Voos diretos da Latam de São Paulo para Jericoacoara a partir de 11 mil milhas o trecho",
+    "description": "O Latam Pass está com passagens aéreas de São Paulo para Jericoacoara a partir de 11 mil milhas o trecho, mais taxas aeroportuárias, em voo direto. Os voos estão disponíveis para viajar em janeiro,... <a href=\"https://www.melhoresdestinos.com.br/milhas/voos-sao-jjd-latam-dez26\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "programId": "latam",
+    "startDate": "2026-12-30",
+    "endDate": null,
+    "image": "",
     "active": true,
     "isAuto": true
   }
