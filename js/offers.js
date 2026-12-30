@@ -4,7 +4,7 @@
    ============================================ */
 
 const LIVE_OFFERS_METADATA = {
-  lastUpdated: "2026-12-30T02:20:47.527Z",
+  lastUpdated: "2026-12-30T11:23:03.017Z",
   status: "success",
   currentMarketPrices: {
   "latam": 23,
@@ -54,7 +54,7 @@ const LIVE_OFFERS = [
   {
     "id": "auto_20261229_4",
     "title": "Smiles oferece até 350% de bônus na compra de milhas",
-    "description": "A Smiles está oferecendo até 350% de bônus para os assinantes do Clube Smiles e/ou clientes Diamante ou Magno que comprarem milhas no programa. A oferta é válida até as 21h de 11 de janeiro de 2027... <a href=\"https://www.melhorescartoes.com.br/compra-milhas-smiles-350-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
+    "description": "A Smiles está oferecendo até 350% de bônus para os assinantes do Clube Smiles e/ou clientes Diamante ou Magno que comprarem milhas no programa. A oferta �� válida até as 21h de 11 de janeiro de 202... <a href=\"https://www.melhorescartoes.com.br/compra-milhas-smiles-350-dez26.html\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600; color:var(--primary);\">Ler no Melhores Cartões ➔</a>",
     "programId": "smiles",
     "startDate": "2026-12-29",
     "endDate": null,
